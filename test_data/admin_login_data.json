@@ -1,0 +1,8 @@
+{
+  "admin_page_url": "https://admin-demo.nopcommerce.com/login",
+  "admin_email": "admin@yourstore.com",
+  "password": "admin",
+  "invalid_admin_email": "admin@invalid_user.com",
+  "expected_login_title": "Your store. Login",
+  "expected_dashboard_title": "Dashboard"
+}
